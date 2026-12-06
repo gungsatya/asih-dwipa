@@ -208,17 +208,18 @@
   </header>
 
   <main class="gallery">
-    <div class="gallery-item"><span class="image-indicator">1 / 11</span><img src="image/1.png" alt="Katalog 1" data-index="1"></div>
-    <div class="gallery-item"><span class="image-indicator">2 / 11</span><img src="image/2.png" alt="Katalog 2" data-index="2"></div>
-    <div class="gallery-item"><span class="image-indicator">3 / 11</span><img src="image/3.png" alt="Katalog 3" data-index="3"></div>
-    <div class="gallery-item"><span class="image-indicator">4 / 11</span><img src="image/4.png" alt="Katalog 4" data-index="4"></div>
-    <div class="gallery-item"><span class="image-indicator">5 / 11</span><img src="image/5.png" alt="Katalog 5" data-index="5"></div>
-    <div class="gallery-item"><span class="image-indicator">6 / 11</span><img src="image/6.png" alt="Katalog 6" data-index="6"></div>
-    <div class="gallery-item"><span class="image-indicator">7 / 11</span><img src="image/7.png" alt="Katalog 7" data-index="7"></div>
-    <div class="gallery-item"><span class="image-indicator">8 / 11</span><img src="image/8.png" alt="Katalog 8" data-index="8"></div>
-    <div class="gallery-item"><span class="image-indicator">9 / 11</span><img src="image/9.png" alt="Katalog 9" data-index="9"></div>
-    <div class="gallery-item"><span class="image-indicator">10 / 11</span><img src="image/10.png" alt="Katalog 10" data-index="10"></div>
-    <div class="gallery-item"><span class="image-indicator">11 / 11</span><img src="image/11.png" alt="Katalog 11" data-index="11"></div>
+    <div class="gallery-item"><span class="image-indicator">1 / 12</span><img src="image/1.png" alt="Katalog 1" data-index="1"></div>
+    <div class="gallery-item"><span class="image-indicator">2 / 12</span><img src="image/2.png" alt="Katalog 2" data-index="2"></div>
+    <div class="gallery-item"><span class="image-indicator">3 / 12</span><img src="image/3.png" alt="Katalog 3" data-index="3"></div>
+    <div class="gallery-item"><span class="image-indicator">4 / 12</span><img src="image/4.png" alt="Katalog 4" data-index="4"></div>
+    <div class="gallery-item"><span class="image-indicator">5 / 12</span><img src="image/5.png" alt="Katalog 5" data-index="5"></div>
+    <div class="gallery-item"><span class="image-indicator">6 / 12</span><img src="image/6.png" alt="Katalog 6" data-index="6"></div>
+    <div class="gallery-item"><span class="image-indicator">7 / 12</span><img src="image/7.png" alt="Katalog 7" data-index="7"></div>
+    <div class="gallery-item"><span class="image-indicator">8 / 12</span><img src="image/8.png" alt="Katalog 8" data-index="8"></div>
+    <div class="gallery-item"><span class="image-indicator">9 / 12</span><img src="image/9.png" alt="Katalog 9" data-index="9"></div>
+    <div class="gallery-item"><span class="image-indicator">10 / 12</span><img src="image/10.png" alt="Katalog 10" data-index="10"></div>
+    <div class="gallery-item"><span class="image-indicator">11 / 12</span><img src="image/11.png" alt="Katalog 11" data-index="11"></div>
+	<div class="gallery-item"><span class="image-indicator">12 / 12</span><img src="image/12.png" alt="Katalog 12" data-index="12"></div>
   </main>
 
   <footer>
@@ -230,7 +231,7 @@
   <div class="modal" id="imageModal">
     <div class="modal-backdrop" id="modalBackdrop"></div>
     <div class="modal-content">
-      <span class="modal-indicator" id="modalIndicator">1 / 11</span>
+      <span class="modal-indicator" id="modalIndicator">1 / 12</span>
       <img id="modalImage" src="" alt="Preview katalog" />
       <button class="modal-close" id="modalClose">&times;</button>
     </div>
@@ -274,7 +275,7 @@
 
     function openModal(src, index) {
       modalImg.src = src;
-      modalIndicator.textContent = `${index} / 11`;
+      modalIndicator.textContent = `${index} / 12`;
       reset();
       modal.classList.add('show');
       document.body.style.overflow = 'hidden';
